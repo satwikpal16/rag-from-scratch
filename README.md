@@ -1,4 +1,4 @@
-# 🔎 RAG From Scratch
+#  RAG From Scratch
 
 A clean, dependency-light implementation of **Retrieval-Augmented Generation (RAG)** in pure Python, with six retrieval strategies: Basic, Multi-Query, RAG-Fusion, Decomposition, Step-Back and HyDE.
 
@@ -6,7 +6,7 @@ Inspired by the freeCodeCamp course *[Learn RAG From Scratch](https://www.youtub
 
 ---
 
-## 📚 Theory
+##  Theory
 
 ### What is RAG?
 Large Language Models (LLMs) are powerful but have three limits:
@@ -63,7 +63,7 @@ A single user question is often a poor search query. These strategies improve re
 
 ---
 
-## 🗂️ Project structure
+##  Project structure
 
 ```
 rag-from-scratch/
@@ -80,7 +80,7 @@ rag-from-scratch/
 └── tests/test_rag.py    # offline unit tests (mocked LLM)
 ```
 
-## 🚀 Quick start
+##  Quick start
 
 ```bash
 git clone <your-repo-url> && cd rag-from-scratch
@@ -130,7 +130,7 @@ EMBED_MODEL=nomic-embed-text
 ```
 > If you change the embedding model, re-run `ingest` (without `--append`) so vectors stay consistent.
 
-## ⚙️ Configuration
+##  Configuration
 
 | Variable | Default | Meaning |
 |---|---|---|
@@ -140,7 +140,7 @@ EMBED_MODEL=nomic-embed-text
 | `TOP_K` | `4` | Chunks passed to the LLM |
 | `INDEX_DIR` | `index_store` | Where the index is saved |
 
-## 🧪 Use it as a library
+##  Use it as a library
 ```python
 from rag.vectorstore import VectorStore
 from rag.pipeline import RAGPipeline
