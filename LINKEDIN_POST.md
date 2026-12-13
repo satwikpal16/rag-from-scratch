@@ -1,18 +1,18 @@
-🚀 Just built RAG from scratch, no LangChain, no vector DB, just Python + NumPy!
+ Just built RAG from scratch, no LangChain, no vector DB, just Python + NumPy!
 
 After watching Lance Martin's "Learn RAG From Scratch" (freeCodeCamp), I wanted to truly understand what happens under the hood, so I implemented the whole pipeline myself.
 
-🔹 Indexing: load → chunk (with overlap) → embed → store
-🔹 Retrieval: cosine similarity over normalised vectors
-🔹 Generation: grounded prompts with source citations & "I don't know" fallback
+ Indexing: load → chunk (with overlap) → embed → store
+ Retrieval: cosine similarity over normalised vectors
+ Generation: grounded prompts with source citations & "I don't know" fallback
 
 And 6 retrieval strategies:
-✅ Basic
-✅ Multi-Query
-✅ RAG-Fusion (Reciprocal Rank Fusion)
-✅ Query Decomposition
-✅ Step-Back prompting
-✅ HyDE
+ Basic
+ Multi-Query
+ RAG-Fusion (Reciprocal Rank Fusion)
+ Query Decomposition
+ Step-Back prompting
+ HyDE
 
 Also included: CLI + chat mode, PDF/web ingestion, Ollama support for free local models, and offline unit tests.
 
