@@ -108,6 +108,14 @@ python main.py chat --strategy hyde               # interactive mode
 pytest -q
 ```
 
+### Free option: Google Gemini
+Get a free key at aistudio.google.com/apikey, then set in `.env`:
+
+OPENAI_API_KEY=<your-gemini-key>
+OPENAI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+CHAT_MODEL=gemini-3.8-flash
+EMBED_MODEL=gemini-embedding-001
+
 ### Free / local models
 Any OpenAI-compatible server works. For example with [Ollama](https://ollama.com):
 ```bash
