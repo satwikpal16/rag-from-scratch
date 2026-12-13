@@ -150,8 +150,8 @@ result = rag.ask("What is HyDE?")
 print(result.answer, [s["source"] for s in result.sources])
 ```
 
-## 🙏 Credits
+##  Credits
 Concepts from *Learn RAG From Scratch* by Lance Martin ([freeCodeCamp](https://www.youtube.com/watch?v=sVcwVQRHIc8)). Code in this repo is an independent implementation.
 
-## 📄 License
+##  License
 MIT
